@@ -1,15 +1,33 @@
+**GitHub repository:** https://github.com/075094-NS/075094_Nirvan-Sehgal_Assignment-2
+
+# 075094_Nirvan Sehgal_Assignment 2
+
+## Submission contents
+| Item | Where |
+| --- | --- |
+| GitHub repository link | https://github.com/075094-NS/075094_Nirvan-Sehgal_Assignment-2 |
+| Project report (PDF) | `075094_Nirvan Sehgal_Assignment 2_Report.pdf` (Word: `075094_Nirvan Sehgal_Assignment 2_Report.docx`) |
+| One-page summary (for the hard copy) | `075094_Nirvan Sehgal_Assignment 2_Summary.pdf` (Word: `075094_Nirvan Sehgal_Assignment 2_Summary.docx`) |
+| Dashboard (MongoDB Atlas Charts, public, no login needed) | https://charts.mongodb.com/charts-project-0-tfthsic/public/dashboards/4a5a3789-bb6a-4a7e-83bb-3fe5334d739b |
+| Dashboard screenshot | `dashboard/atlas_charts_dashboard_assignment2.jpg` |
+| Data loaded into Atlas for the dashboard | `mongo/04_atlas_load_and_dashboard_data.js` (database `olist_a2`) |
+| Scripts, data and query outputs | `scripts/`, `data/`, `mongo/`, `outputs/` (details below) |
+
+**Dashboard:** 5 charts: late-delivery rate by state, late rate by purchase month, review score late vs on time, the 20 flagged sellers, late deliveries (6,531). The `dash_*` collections are built in Atlas with the same aggregation pipelines as the assignment scripts, so every number on the dashboard equals the number in the report.
+
+---
+
+> **How the GitHub copy is packed:** GitHub's browser upload limits file size, so the data and full project folder are stored as 12 zip parts (`part01` … `part12`, each under 7 MB).
+> Download all twelve and unzip them into one place; together they recreate the project folder (it unzips as `075094-Nirvan-Sehgal-Assignment-2-DBMS/`, the folder's earlier name).
+> `part01` scripts, queries, outputs · `part02`–`part07` cleaned data · `part08`–`part12` original Olist CSV files, licence and checksums.
+> The report, summary, dashboard screenshot and the MongoDB scripts (`mongo/`) are also uploaded unzipped.
+
+---
+
 # 075094 Nirvan Sehgal – Assignment 2 DBMS
 **Two business problems, analysed with MongoDB queries** · Olist Brazilian e-commerce data (real, anonymised orders)
 
-> **How this repository is packed:** GitHub's browser upload limits file size, so the project folder is stored as 12 zip parts (each under 7 MB).
-> Download all twelve and unzip them into the same place; together they recreate the folder `075094-Nirvan-Sehgal-Assignment-2-DBMS/` (33 files).
-> - `part01` – scripts, MongoDB queries, outputs, README and report
-> - `part02`–`part07` – cleaned data (5 order files, products and sellers)
-> - `part08`–`part12` – original Olist CSV files, licence and checksums
-> The report (`075094-Nirvan-Sehgal-Assignment-2-DBMS.docx`) and this README are also uploaded unzipped.
-
-
-Full report: `075094-Nirvan-Sehgal-Assignment-2-DBMS.docx`
+Full report: `075094_Nirvan Sehgal_Assignment 2_Report.pdf` (Word version: `075094_Nirvan Sehgal_Assignment 2_Report.docx`)
 
 ## Problems
 | | Problem 1 – Late deliveries | Problem 2 – Seller quality |
@@ -40,7 +58,7 @@ mongosh --quiet --file mongo/03_problem2_sellers.js   # Problem 2
 python scripts/reference_results.py                   # optional: independent pandas cross-check
 ```
 In MongoDB Compass the scripts can also be pasted into the built-in mongosh shell (they fall back to
-`C:/Users/nirva/Documents/075094-Nirvan-Sehgal-Assignment-2-DBMS`; edit `BASE` if the folder is elsewhere).
+`C:/Users/nirva/Documents/075094_Nirvan Sehgal_Assignment 2`; edit `BASE` if the folder is elsewhere).
 Each script saves its output in `outputs/` (`01_load_output.txt`, `02_problem1_output.txt`, `03_problem2_output.txt`).
 
 ## Expected results
